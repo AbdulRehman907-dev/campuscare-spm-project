@@ -1,0 +1,10 @@
+{
+  "name": "campus-issue-manager",
+  "version": "1.0.0",
+  "description": "Offline campus complaint and maintenance management application",
+  "main": "backend/application-server.js",
+  "scripts": {
+    "start": "node backend/application-server.js"
+  },
+  "license": "ISC"
+}
